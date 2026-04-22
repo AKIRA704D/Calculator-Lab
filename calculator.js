@@ -31,3 +31,7 @@ function calculateQuotient(num1, num2) {
 }
 
 console.log(calculateQuotient(3, 0));
+
+function calculateSquare(num) {
+  return num ** 2;
+}
